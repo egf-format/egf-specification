@@ -1,7 +1,5 @@
 # Educational Game Format (EGF)
 
-[Current specification · EGF 1.1.1](https://www.egf-format.org/specifications/1.1.1/) · [Official website](https://www.egf-format.org/) · [Contributing](#contributing)
-
 ## Overview
 
 The Educational Game Format (EGF) is an open file format for representing and packaging educational games using a scene-based model.
