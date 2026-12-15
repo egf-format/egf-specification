@@ -36,7 +36,11 @@ Hervé Yvis is the founding Maintainer and initial Specification Editor.
 
 Educators, developers, researchers, organizations and other interested parties are welcome to participate. Contributions can include feature proposals, editorial corrections, interoperability reports and conformance test cases.
 
-Before contributing, read the [Contributor License Agreement](00-contributor-license-agreement.md), [Contribution Policy](06-contributing.md), [Governance Policy](05-governance.md) and [Code of Conduct](08-code-of-conduct.md). Make sure a signed Contributor License Agreement covers your contribution.
+Before contributing, read the [Contributor License Agreement](00-contributor-license-agreement.md), [Contribution Policy](06-contributing.md), [Governance Policy](05-governance.md) and [Code of Conduct](08-code-of-conduct.md).
+
+Contributors must be covered by a signed Contributor License Agreement (CLA).
+
+[CLA Assistant](https://cla-assistant.io/) automatically verifies the CLA status of pull requests and provides signing instructions when necessary. The CLA check must pass before a pull request can be merged.
 
 - **Report an interoperability issue.** Open a [GitHub issue](https://github.com/egf-format/egf-specification/issues) with the EGF version, the tools and versions you tested, what you expected and what happened. Include a small example package if possible.
 - **Propose a change.** Start a [discussion in GitHub Issues](https://github.com/egf-format/egf-specification/issues) before drafting a substantial change. Identify the relevant section, explain the use case and describe the impact on existing games and implementations.
@@ -50,6 +54,6 @@ EGF 1.0, 1.1 and 1.1.1 are available under [CC BY 4.0](https://creativecommons.o
 
 ## Contact
 
-For questions about EGF or signing the [Contributor License Agreement](00-contributor-license-agreement.md), email <contact@egf-format.org>.
+For questions about EGF, participation in the Working Group or the Contributor License Agreement, email <contact@egf-format.org>.
 
 To report a violation of the [Code of Conduct](08-code-of-conduct.md), use the contact listed in [Notices](03-notices.md#code-of-conduct).
