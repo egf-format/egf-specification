@@ -1,23 +1,57 @@
-# Community Specification
+# Educational Game Format (EGF)
 
-## What is the Community Specification For?
+[Current specification · EGF 1.1.1](https://www.egf-format.org/specifications/1.1.1/) · [Official website](https://www.egf-format.org/) · [Contributing](#contributing)
 
-The Community Specification process is a repository-based approach for creating standards and specifications in version control systems, such as Git.
+## Overview
 
-## What is the benefit?
+The Educational Game Format (EGF) is an open file format for representing and packaging educational games using a scene-based model.
 
-The Community Specification allows you to start a specification development effort as easily as an open source project.  The Community Specification incorporates the terms and processes required for standards and specification development, including legal terms, intellectual property issues, due process, and governance.  It also provides the mechanisms to allow your project to grow and scale.  For example, the Community Specification provides the basis to take your specification to other standards bodies, including international standards bodies, for formal standardization if your community desires to pursue those options.
+An educator can create a game in an EGF Editor and share a single `.egf` file with learners, who can then play it using any conforming EGF Reader that supports the features used by the game.
 
-## How to get started?
+The file is a ZIP archive containing XML documents and resources such as images, audio and video.
 
-Instructions for using the Community Specification are included in the getting-started.md file.
+Hervé Yvis created EGF in 2025. The first specification was published on November 25, 2025.
 
-## Could I just use an open source license for my specifications? Why should I use a specification license?
+## Published Specifications
 
-Open source is collaboration around a specific codebase, while specifications provide a blueprint developers implement in different ways in many different codebases. Accordingly, open source licenses provide terms to use and modify a particular codebase and specification licenses are designed to provide terms for separate independent implementations of the specification. Because of this, if you use an open source license for specifications, people implementing those specifications may be doing so without the meaningful copyright or patent grants that you expect.
+| Edition | Status | Format version in the EGF Core File |
+| --- | --- | --- |
+| [EGF 1.1.1](https://www.egf-format.org/specifications/1.1.1/) | Current | `1.1` |
+| [EGF 1.1](https://www.egf-format.org/specifications/1.1/) | Previous | `1.1` |
+| [EGF 1.0](https://www.egf-format.org/specifications/1.0/) | Previous | `1.0` |
 
-A second difference is that common open source software and specification licenses tend to have different coverage scopes for intellectual property terms. Open source licenses generally grant terms scoped only to a contributor's contributions. Specification licenses, however, generally cover implementations of the entire specification, regardless of who made the actual contribution. Because the specification will often be developed with contributions from multiple organizations, the various contributing organizations will often want to review and approve the full specification before extending patent commitments to the final, combined result.
+Edition 1.1.1 updated the specification license. The technical requirements remain unchanged from edition 1.1.
 
-## Who developed the Community Specification
+## Development and Governance
 
-The Community Specification has been developed via the [Joint Development Foundation](http://www.jointdevelopment.org), with inspiration from the [Open Web Foundation agreements](http://openwebfoundation.org) and the [Alliance for Open Media Patent License 1.0](http://aomedia.org/license/patent-license/).
+This repository supports the collaborative development and maintenance of the EGF specification.
+
+The EGF Working Group defines the format and the conformance criteria for EGF Packages, EGF Readers and EGF Editors, with the goal of interoperability across independent implementations.
+
+The [Scope](02-scope.md) defines the boundaries of the Working Group's activities.
+
+EGF is an independent project that uses the Joint Development Foundation's [Community Specification 1.0](https://github.com/CommunitySpecification/Community_Specification) framework.
+
+Hervé Yvis is the founding Maintainer and initial Specification Editor.
+
+## Contributing
+
+Educators, developers, researchers, organizations and other interested parties are welcome to participate. Contributions can include feature proposals, editorial corrections, interoperability reports and conformance test cases.
+
+Before contributing, read the [Contributor License Agreement](00-contributor-license-agreement.md), [Contribution Policy](06-contributing.md), [Governance Policy](05-governance.md) and [Code of Conduct](08-code-of-conduct.md). Make sure a signed Contributor License Agreement covers your contribution.
+
+- **Report an interoperability issue.** Open a [GitHub issue](https://github.com/egf-format/egf-specification/issues) with the EGF version, the tools and versions you tested, what you expected and what happened. Include a small example package if possible.
+- **Propose a change.** Start a [discussion in GitHub Issues](https://github.com/egf-format/egf-specification/issues) before drafting a substantial change. Identify the relevant section, explain the use case and describe the impact on existing games and implementations.
+- **Submit wording.** Open a pull request targeting the `main` branch of `egf-format/egf-specification` and link the related issue.
+
+## Licensing
+
+The [Community Specification License 1.0](01-community-specification-license-v1.md) applies to specifications developed through this process. Source code and sample code are covered by the MIT License unless otherwise marked. See [Licenses](04-license.md) for details.
+
+EGF 1.0, 1.1 and 1.1.1 are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). For EGF 1.0 and 1.1, the [EGF Specification License 1.0](https://www.egf-format.org/legal_notices/egf_specification_license_1_0/) is also available as an alternative.
+
+## Contact
+
+For questions about EGF or signing the [Contributor License Agreement](00-contributor-license-agreement.md), email <contact@egf-format.org>.
+
+To report a violation of the [Code of Conduct](08-code-of-conduct.md), use the contact listed in [Notices](03-notices.md#code-of-conduct).
